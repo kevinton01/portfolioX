@@ -1,0 +1,150 @@
+{
+  "data": [
+    {
+      "id": "R_kgDOJWL0-g",
+      "name": "End-to-End AI Web Platform",
+      "createdAt": "Jan 2025 - Sep 2025",
+      "url": "https://github.com/kevinton01/ai-web-platform",
+      "description": "A full-stack AI platform that integrates multiple models into a unified web interface for real-time inference, data processing, and intelligent decision support.",
+      "isFork": false,
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "simple-icons:python"
+        },
+        {
+          "name": "Tensorflow",
+          "iconifyClass": "simple-icons:tensorflow"
+        },
+        {
+          "name": "React",
+          "iconifyClass": "simple-icons:react"
+        },
+        {
+          "name": "Node.js",
+          "iconifyClass": "simple-icons:nodedotjs"
+        },
+        {
+          "name": "MongoDB",
+          "iconifyClass": "simple-icons:mongodb"
+        }
+      ]
+    },
+    {
+      "id": "R_kgDOG_vYHA",
+      "name": "Intelligent Classification Engine",
+      "createdAt": "May 2023 - Oct 2023",
+      "url": "https://github.com/kevinton01/intelligent-classification-engine",
+      "description": "A machine learning-based classification system designed to analyze structured and unstructured data for accurate predictions and automated categorization.",
+      "isFork": false,
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "simple-icons:python"
+        },
+        {
+          "name": "Scikit-learn",
+          "iconifyClass": "simple-icons:scikitlearn"
+        },
+        {
+          "name": "Pandas",
+          "iconifyClass": "simple-icons:pandas"
+        },
+        {
+          "name": "Numpy",
+          "iconifyClass": "simple-icons:numpy"
+        },
+        {
+          "name": "Flask",
+          "iconifyClass": "simple-icons:flask"
+        }
+      ]
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnkyNDU0NjcyNzQ=",
+      "name": "Analytics Platform",
+      "createdAt": "Jan 2026 - May 2026",
+      "url": "https://github.com/kevinton01/analaytics-platform",
+      "description": "A data-driven analytics platform that transforms raw datasets into interactive dashboards and actionable insights using AI-powered visualization tools.",
+      "isFork": false,
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "simple-icons:python"
+        },
+        {
+          "name": "Flask",
+          "iconifyClass": "simple-icons:flask"
+        },
+        {
+          "name": "Scikit-learn",
+          "iconifyClass": "simple-icons:scikitlearn"
+        },
+        {
+          "name": "React",
+          "iconifyClass": "simple-icons:react"
+        },
+        {
+          "name": "MongoDB",
+          "iconifyClass": "simple-icons:mongodb"
+        }
+      ]
+    },
+    {
+      "id": "R_kgDOG0_8uQ",
+      "name": "Smart Productivity System",
+      "createdAt": "Feb 2024 - Sep 2024",
+      "url": "https://github.com/kevinton01/smart-productivity-system",
+      "description": "An intelligent task management system that helps users organize, prioritize, and automate workflows to improve productivity and efficiency.",
+      "isFork": false,
+      "languages": [
+        {
+          "name": "React",
+          "iconifyClass": "simple-icons:react"
+        },
+        {
+          "name": "Node.js",
+          "iconifyClass": "simple-icons:nodedotjs"
+        },
+        {
+          "name": "Express.js",
+          "iconifyClass": "simple-icons:express"
+        },
+        {
+          "name": "MongoDB",
+          "iconifyClass": "simple-icons:mongodb"
+        },
+        {
+          "name": "JWT",
+          "iconifyClass": "simple-icons:jsonwebtokens"
+        }
+      ]
+    },
+    {
+      "id": "R_kgDOGcPKSQ",
+      "name": "Personal Developer Portfolio Platform",
+      "createdAt": "Jan 2023 - Feb 2023",
+      "url": "https://github.com/kevinton01/portfolioX",
+      "description": "A modern, customizable portfolio platform for developers to showcase projects, skills, and achievements with a clean and responsive design.",
+      "isFork": false,
+      "languages": [
+        {
+          "name": "React",
+          "iconifyClass": "simple-icons:react"
+        },
+        {
+          "name": "JavaScript",
+          "iconifyClass": "simple-icons:javascript"
+        },
+        {
+          "name": "CSS",
+          "iconifyClass": "simple-icons:css"
+        },
+        {
+          "name": "Vercel",
+          "iconifyClass": "simple-icons:python"
+        }
+      ]
+    }
+  ]
+}
