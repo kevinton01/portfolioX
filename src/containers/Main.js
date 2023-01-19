@@ -48,6 +48,17 @@ export default class Main extends Component {
               )
             }
           />
+          <Route
+            path="/home"
+            render={(props) => <Home {...props} theme={this.props.theme} />}
+          />
+          <Route
+            path="/experience"
+            exact
+            render={(props) => (
+              <Experience {...props} theme={this.props.theme} />
+            )}
+          />
         </Switch>
       </BrowserRouter>
     );
