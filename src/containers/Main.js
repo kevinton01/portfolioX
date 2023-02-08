@@ -81,7 +81,16 @@ export default class Main extends Component {
             path="/projects"
             render={(props) => <Projects {...props} theme={this.props.theme} />}
           />
-
+          <Route
+            path="/resume"
+            render={(props) => (
+              <ResumePage {...props} theme={this.props.theme} />
+            )}
+          />
+          <Route
+            path="*"
+            render={(props) => <Error404 {...props} theme={this.props.theme} />}
+          />
         </Switch>
       </BrowserRouter>
     );
