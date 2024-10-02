@@ -119,6 +119,32 @@
           "iconifyClass": "simple-icons:jsonwebtokens"
         }
       ]
+    },
+    {
+      "id": "R_kgDOGcPKSQ",
+      "name": "Personal Developer Portfolio Platform",
+      "createdAt": "Jan 2023 - Feb 2023",
+      "url": "https://github.com/kevinton01/portfolioX",
+      "description": "A modern, customizable portfolio platform for developers to showcase projects, skills, and achievements with a clean and responsive design.",
+      "isFork": false,
+      "languages": [
+        {
+          "name": "React",
+          "iconifyClass": "simple-icons:react"
+        },
+        {
+          "name": "JavaScript",
+          "iconifyClass": "simple-icons:javascript"
+        },
+        {
+          "name": "CSS",
+          "iconifyClass": "simple-icons:css"
+        },
+        {
+          "name": "Vercel",
+          "iconifyClass": "simple-icons:python"
+        }
+      ]
     }
   ]
 }
