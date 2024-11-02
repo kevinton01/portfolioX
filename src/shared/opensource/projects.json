@@ -89,6 +89,36 @@
           "iconifyClass": "simple-icons:mongodb"
         }
       ]
+    },
+    {
+      "id": "R_kgDOG0_8uQ",
+      "name": "Smart Productivity System",
+      "createdAt": "Feb 2024 - Sep 2024",
+      "url": "https://github.com/kevinton01/smart-productivity-system",
+      "description": "An intelligent task management system that helps users organize, prioritize, and automate workflows to improve productivity and efficiency.",
+      "isFork": false,
+      "languages": [
+        {
+          "name": "React",
+          "iconifyClass": "simple-icons:react"
+        },
+        {
+          "name": "Node.js",
+          "iconifyClass": "simple-icons:nodedotjs"
+        },
+        {
+          "name": "Express.js",
+          "iconifyClass": "simple-icons:express"
+        },
+        {
+          "name": "MongoDB",
+          "iconifyClass": "simple-icons:mongodb"
+        },
+        {
+          "name": "JWT",
+          "iconifyClass": "simple-icons:jsonwebtokens"
+        }
+      ]
     }
   ]
 }
