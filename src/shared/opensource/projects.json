@@ -60,6 +60,35 @@
         }
       ]
     },
-    
+    {
+      "id": "MDEwOlJlcG9zaXRvcnkyNDU0NjcyNzQ=",
+      "name": "Analytics Platform",
+      "createdAt": "Jan 2026 - May 2026",
+      "url": "https://github.com/kevinton01/analaytics-platform",
+      "description": "A data-driven analytics platform that transforms raw datasets into interactive dashboards and actionable insights using AI-powered visualization tools.",
+      "isFork": false,
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "simple-icons:python"
+        },
+        {
+          "name": "Flask",
+          "iconifyClass": "simple-icons:flask"
+        },
+        {
+          "name": "Scikit-learn",
+          "iconifyClass": "simple-icons:scikitlearn"
+        },
+        {
+          "name": "React",
+          "iconifyClass": "simple-icons:react"
+        },
+        {
+          "name": "MongoDB",
+          "iconifyClass": "simple-icons:mongodb"
+        }
+      ]
+    }
   ]
 }
