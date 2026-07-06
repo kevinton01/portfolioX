@@ -229,7 +229,6 @@ If you are stuck somewhere and want to observe the deployment process in depth, 
 
 <p align="center"> 
     <a href="http://www.youtube.com/watch?v=IwBS39TOmpA" target="_blank">
-    <img src="http://img.youtube.com/vi/IwBS39TOmpA/0.jpg"></img>
   </a>
 </p>
 
@@ -258,7 +257,7 @@ This project is licensed under the MIT License - see the [LICENSE.md](./LICENSE)
 <table>
   <tbody>
     <tr>
-      <td align="center" valign="top" width="14.28%"><a href="http://kevinton01.github.io"><img src="https://avatars3.githubusercontent.com/u/20843596?s=460&u=7f184b911f73ae1dc5765ab686fff2b2e984830f&v=4?s=100" width="100px;" alt="Kevin Ton"/><br /><sub><b>Kevin Ton</b></sub></a><br /><a href="https://github.com/kevinton01/portfolioX/commits?author=kevinton01" title="Code">💻</a> <a href="https://github.com/kevinton01/portfolioX/commits?author=kevinton01" title="Documentation">📖</a> <a href="#design-kevinton01" title="Design">🎨</a> <a href="#maintenance-kevinton01" title="Maintenance">🚧</a> <a href="#ideas-kevinton01" title="Ideas, Planning, & Feedback">🤔</a></td>
+      <td align="center" valign="top" width="14.28%"><a href="http://kevinton01.github.io"><img src="https://avatars.githubusercontent.com/u/300207594?s=400&u=b66140121f6a9282d36addf9cb3d42e5cb820baa&v=4" width="100px;" alt="Kevin Ton"/><br /><sub><b>Kevin Ton</b></sub></a><br /><a href="https://github.com/kevinton01/portfolioX/commits?author=kevinton01" title="Code">💻</a> <a href="https://github.com/kevinton01/portfolioX/commits?author=kevinton01" title="Documentation">📖</a> <a href="#design-kevinton01" title="Design">🎨</a> <a href="#maintenance-kevinton01" title="Maintenance">🚧</a> <a href="#ideas-kevinton01" title="Ideas, Planning, & Feedback">🤔</a></td>
     </tr>
   </tbody>
 </table>
