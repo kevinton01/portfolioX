@@ -2,7 +2,8 @@
 
 .header {
   display: block;
-  max-width: 90%;
+  width: 90vw;
+  position: relative;
   padding: 20px 10px;
   margin: 0px auto;
 }
@@ -130,6 +131,7 @@
     float: left;
   }
   .header {
+    width: 90vw;
     display: flex;
     align-items: center;
     justify-content: space-between;
